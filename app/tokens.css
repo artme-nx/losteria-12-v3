@@ -1,0 +1,85 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-carta-100: #F6EFE1;
+  --primitive-color-carta-200: #ECE2CB;
+  --primitive-color-carta-300: #DCCBA0;
+  --primitive-color-inchiostro-700: #4A3B2B;
+  --primitive-color-inchiostro-800: #2E251B;
+  --primitive-color-inchiostro-900: #221B14;
+  --primitive-color-inchiostro-950: #16110C;
+  --primitive-color-rosso-300: #E38C82;
+  --primitive-color-rosso-500: #C4211E;
+  --primitive-color-rosso-600: #A11815;
+  --primitive-color-rosso-700: #7E1210;
+  --primitive-color-rosso-900: #4A0A08;
+  --primitive-font-display: var(--font-bodoni), 'Bodoni Moda', Didot, Georgia, serif;
+  --primitive-font-sans: var(--font-manrope), Manrope, system-ui, sans-serif;
+  --primitive-font-mono: var(--font-space-mono), 'Space Mono', ui-monospace, monospace;
+  --primitive-motion-duration-micro: 160ms;
+  --primitive-motion-duration-base: 280ms;
+  --primitive-motion-duration-kinetic: 0.95s;
+  --primitive-motion-duration-kinetic-slow: 1.3s;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-snap: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --primitive-motion-ease-soft: cubic-bezier(0.65, 0, 0.35, 1);
+  --primitive-tracking-tight: -0.02em;
+  --primitive-tracking-label: 0.3em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #F6EFE1;
+  --foreground: #16110C;
+  --card: #ECE2CB;
+  --card-foreground: #16110C;
+  --muted: #ECE2CB;
+  --muted-foreground: #4A3B2B;
+  --border: #DCCBA0;
+  --ring: #C4211E;
+  --radius: 0.125rem;
+  --accent: #C4211E;
+  --accent-foreground: #F6EFE1;
+  --accent-dim: #4A0A08;
+  --accent-soft: #E38C82;
+  --ink: #16110C;
+  --ink-soft: #4A3B2B;
+  --paper: #F6EFE1;
+  --paper-raised: #ECE2CB;
+  --rule: #DCCBA0;
+  --invert-background: #16110C;
+  --invert-foreground: #F6EFE1;
+  --invert-muted-foreground: #DCCBA0;
+  --invert-rule: #4A3B2B;
+  --type-display: var(--font-bodoni), 'Bodoni Moda', Didot, Georgia, serif;
+  --type-body: var(--font-manrope), Manrope, system-ui, sans-serif;
+  --type-mono: var(--font-space-mono), 'Space Mono', ui-monospace, monospace;
+  --ease-in: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-soft: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-micro: 160ms;
+  --duration-base: 280ms;
+  --duration-kinetic: 0.95s;
+  --duration-kinetic-slow: 1.3s;
+  --tracking-tight: -0.02em;
+  --tracking-label: 0.3em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --numeral-size-hero: clamp(9rem, 32vw, 28rem);
+  --numeral-size-lg: clamp(5rem, 16vw, 12rem);
+  --numeral-size-md: clamp(3rem, 9vw, 6.5rem);
+  --numeral-color: #C4211E;
+  --stamp-border-color: #16110C;
+  --stamp-radius: 0.125rem;
+  --stamp-rotate: -3deg;
+  --button-primary-bg: #C4211E;
+  --button-primary-fg: #F6EFE1;
+  --button-primary-hover-bg: #7E1210;
+  --button-ghost-border: rgba(22, 17, 12, 0.35);
+  --button-ghost-hover-border: #C4211E;
+  --hero-title-size: clamp(2.6rem, 6.4vw, 5.2rem);
+}
